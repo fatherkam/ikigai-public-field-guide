@@ -12,3 +12,18 @@ Start a new session and say **“I love coffee.”** Expect a short choice of pa
 - **Pay:** For a business, compare cash over time with regular, slow or no sales. A first payment is not the same as recovering startup costs.
 
 Home and References complete the six-view offline report. Claims link to evidence; unknowns stay unknown. The template is a starting point for the assistant, not a finished report.
+
+## Skill 2: Does this pursuit fit my life?
+
+Copy `skills/ikigai-personal-feasibility/` into your OpenClaw workspace's
+`skills/` directory as a separate skill. Start a private session and ask:
+“Use ikigai-personal-feasibility to help me decide whether to test this pursuit.”
+No connected accounts are required. Confirm or correct the personal baseline
+before asking for a recommendation. Supply a completed field guide to compare
+staying, trying the work part-time, and switching in the Life Projection view.
+The included renderer uses Python 3; the finished report needs only a browser.
+Do not store personal reports or financial or health records in this repository.
+
+## Terms
+
+Personal, noncommercial use only. See [LICENSE](LICENSE) for permissions and limits.

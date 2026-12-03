@@ -1,0 +1,9 @@
+# Report model
+
+Use an object with a short `title`, booleans `baseline_confirmed` and `completed_guide_approved`, and a `views` object. Use literal booleans only. Record confirmation in the private conversation; the flags reflect it, not the agent's confidence. A guide counts only when complete, available to inspect, and supplied or approved for this decision.
+
+Required view names: Health, Wealth, Love, Over Time. Add Life Projection only after both gates pass. Each view is an array of cards with strings `heading`, `text` and optional `details` (source type, date, assumptions or calculations). No HTML in data. Start each view with its takeaway. Use short, concrete headings. Do not distribute the data model.
+
+Health, Wealth, Love: today, desired future, responsibility changes, hard limits and unknowns. Over Time: an ordinary desired week, dated milestones, retirement and later-life scenarios. Life Projection: decision and reason first; then current path, bounded trial and full switch over identical horizons; next experiment and review date. Render only the details needed for this decision.
+
+Use today's purchasing power. For each year, carry opening savings forward at the stated real return, then add that year's net contributions or subtract unmet spending after benefits. Separate liquid risk money from protected assets. Never silently fund a deficit from a protected account. Show unfunded gaps rather than compounding a negative asset balance. Compare employer contributions, vesting and accrued versus prospective benefits. Show units, dates and which assumptions change in each stress test. To change horizon, ask the person for an alternate age and regenerate; extending the horizon must not change earlier balances. When data are absent show what number would change the conclusion, not a fabricated balance.
