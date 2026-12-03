@@ -1,5 +1,17 @@
 # Ikigai Public Field Guide
 
+## Try either skill in Muse, ChatGPT, or another chat assistant
+
+Start a fresh chat for each test. Copy one prompt:
+
+**Explore the work:** “Read https://raw.githubusercontent.com/fatherkam/ikigai-public-field-guide/main/AGENTS.md and follow Route 1. I love coffee.”
+
+**Test personal fit:** “Read https://raw.githubusercontent.com/fatherkam/ikigai-public-field-guide/main/AGENTS.md and follow Route 2. Would a coffee cart fit my life? This is a fictional test. Use only my answers in this chat.”
+
+The first assistant should offer paths and wait. The second should start a private assessment, not recommend buying a cart. If the chat cannot open links, [download the ZIP](https://github.com/fatherkam/ikigai-public-field-guide/archive/refs/heads/main.zip), unzip it, and attach [AGENTS.md](AGENTS.md) plus the instruction files named under your route. Paste their text instead if uploads are unavailable. You do not need to connect accounts for either test.
+
+## Skill 1: Explore a field
+
 Turn “I love coffee” into a field guide to one kind of work. First choose a path. If local demand, costs or rules matter, choose a market before research starts.
 
 [Download the skill ZIP](https://github.com/fatherkam/ikigai-public-field-guide/archive/refs/heads/main.zip). Unzip it and rename the folder `ikigai-public-field-guide`. Put the whole folder in your agent’s skills directory (for an OpenClaw workspace, use `skills/` inside that workspace). Or give the folder to a research-capable assistant and ask it to follow SKILL.md. Keep the assets and references with it.
