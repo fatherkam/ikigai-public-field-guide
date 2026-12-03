@@ -1,0 +1,14 @@
+# Ikigai Public Field Guide
+
+Turn “I love coffee” into a field guide to one kind of work. First choose a path. If local demand, costs or rules matter, choose a market before research starts.
+
+[Download the skill ZIP](https://github.com/fatherkam/ikigai-public-field-guide/archive/refs/heads/main.zip). Unzip it and rename the folder `ikigai-public-field-guide`. Put the whole folder in your agent’s skills directory (for an OpenClaw workspace, use `skills/` inside that workspace). Or give the folder to a research-capable assistant and ask it to follow SKILL.md. Keep the assets and references with it.
+
+Start a new session and say **“I love coffee.”** Expect a short choice of paths, not a finished report. Research needs access to public sources; reading the finished guide does not. Unzip the generated report and open index.html.
+
+- **Love:** Choose what appeals to you. Get a small real-world activity to confirm it or test an uncertainty. No pass/fail score.
+- **Need:** Check evidence that people buy and, separately, how much competition they face.
+- **Skill:** See the branches, practice tasks and evidence that can earn the next opportunity.
+- **Pay:** For a business, compare cash over time with regular, slow or no sales. A first payment is not the same as recovering startup costs.
+
+Home and References complete the six-view offline report. Claims link to evidence; unknowns stay unknown. The template is a starting point for the assistant, not a finished report.
