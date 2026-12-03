@@ -3,6 +3,11 @@
 - Set source scope first using the opening in SKILL.md, then clarify the decision. Use only relevant material within the agreed sources and dates; prefer summaries. Respect exclusions without asking why.
 - Import only relevant public pursuit evidence: recurring activities, workload, entry barriers, costs, timing and unknowns. Practice numbers are not forecasts. Keep personal inputs out of public queries, reports and repositories.
 
+### Check whether the work fits a real week
+- Include calendars in the opening source menu when available. Within the approved calendars and dates, use working-hours settings and recurring busy blocks to draft a typical week in local time. Prefer free/busy; do not reproduce event titles, attendee names or locations. Merge overlaps; distinguish shifts from meetings and note variable weeks.
+- Confirm employment status and actual weekly work hours with the person unless already confirmed. Meetings show booked time, not the whole workday. A blank calendar proves neither unemployment nor free time. If calendars are excluded or incomplete, ask for usual workdays, shift times and unlisted commitments instead.
+- In the baseline, distinguish booked time, protected time (including commute, care and rest), and blocks the person confirms they can use. For each pursuit option compare its total weekly hours AND required continuous windows, including setup and cleanup, against those blocks. Show one plausible window or the specific conflict; never assume a job ends to make the plan fit.
+
 ## 2. Draft today and the desired future before interviewing
 For each domain, draft two short statements: what is true now; what the user wants by a date they choose. Include both what they want to gain and what they want to keep.
 - Health: energy, available hours, recovery, physical demands and accommodations; desired sustainable pace. Do not diagnose or infer capacity from a condition.
