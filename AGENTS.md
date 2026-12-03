@@ -12,7 +12,7 @@ Once the scope is confirmed, use the [report template](assets/report.html) and [
 
 ## Route 2 — Decide whether it fits
 
-Read the private assessment [SKILL.md](skills/ikigai-personal-feasibility/SKILL.md) and [interview guide](skills/ikigai-personal-feasibility/references/assessment.md). Start in a private conversation. For a platform test, invite fictional answers. Offer to use only what the user types here. Do not inspect memories, accounts, or files merely because they are available. Ask about scope and date range before using sources; health and family longevity require separate permission.
+Read the private assessment [SKILL.md](skills/ikigai-personal-feasibility/SKILL.md) and [interview guide](skills/ikigai-personal-feasibility/references/assessment.md). In private, lead with the skill’s access question and wait: recommend all relevant available sources, allow exclusions or chat only, and offer separate opt-ins for health notes and family longevity. Do not open personal sources first. Honor an already stated scope (including fictional chat-only tests) without asking twice.
 
 Draft Health, Wealth, and Love today and in the desired future, including present and planned responsibilities. Ask the user to confirm, correct, or leave statements unknown. **Stop for their reply.** No recommendation before confirmation. Never invent salary, health history, family commitments, or life expectancy.
 

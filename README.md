@@ -30,7 +30,7 @@ Home and References complete the six-view offline report. Claims link to evidenc
 Copy `skills/ikigai-personal-feasibility/` into your OpenClaw workspace's
 `skills/` directory as a separate skill. Start a private session and ask:
 “Use ikigai-personal-feasibility to help me decide whether to test this pursuit.”
-No connected accounts are required. Confirm or correct the personal baseline
+The first question is what your agent may use: all relevant available sources (recommended), all except what you name, or just this chat. Health notes and family longevity are optional, separate choices. No connections are required. Confirm or correct the personal baseline
 before asking for a recommendation. Supply a completed field guide to compare
 staying, trying the work part-time, and switching in the Life Projection view.
 The included renderer uses Python 3; the finished report needs only a browser.

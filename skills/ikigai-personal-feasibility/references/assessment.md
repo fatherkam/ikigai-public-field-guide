@@ -1,6 +1,6 @@
 ## 1. Define the decision and the evidence scope
 - Name the role, scale, time horizon and alternative (including keeping things as they are). Buying a coffee cart is not the same decision as trying one shift.
-- In private, offer a short source menu: relevant memories and goals, calendar and commitments, budgets or financial summaries, and health or activity notes. Show what is available, what it can answer, and let the user include or exclude sources. Read only relevant material within the agreed scope; prefer summaries and bounded date ranges. Do not contact anyone. Offer a no-connections route.
+- Set source scope first using the opening in SKILL.md, then clarify the decision. Use only relevant material within the agreed sources and dates; prefer summaries. Respect exclusions without asking why.
 - Import only relevant public pursuit evidence: recurring activities, workload, entry barriers, costs, timing and unknowns. Practice numbers are not forecasts. Keep personal inputs out of public queries, reports and repositories.
 
 ## 2. Draft today and the desired future before interviewing
